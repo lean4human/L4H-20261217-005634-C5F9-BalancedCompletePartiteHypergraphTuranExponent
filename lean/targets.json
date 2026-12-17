@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005634-C5F9-BalancedCompletePartiteHypergraphTuranExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d3c474cc9753781038c49a5f5ab6da2cc2e5d47d33f78d210ea36316f97d4cb2",
+      "source": {
+        "revision": "c89ab85a8c18605f65cfecec9994eadf8b9a3dd6",
+        "path": "README.md",
+        "sha256": "7943ebc709f5e787d1884e1ea5bee1ad4c57d2603deff8ee5d2c13f841549d88",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems no. 1158, the main question beginning “Is it true that” immediately after the definition of the forbidden hypergraph. The entry cites Va99, item 3.65.",
+        "prior_credit": "Paul Erdős established the classical upper estimate and a lower estimate with a weaker exponent in 1964. The Formal Conjectures authors recorded the exponent question with explicit parameter bounds and eventual quantifiers."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every pair of integers $t,r\\ge 2$ and every real $\\varepsilon>0$, there is an integer $N=N(t,r,\\varepsilon)$ such that for every integer $n\\ge N$,\n\n$$\\operatorname{ex}_t(n,K_t(r)) \\ge n^{\\,t-r^{1-t}-\\varepsilon}.$$",
+          "title": "Erdős Problem 1158 on the Turán exponent for complete balanced partite hypergraphs",
+          "value": "A proof would identify the exponent in the known upper estimate as the asymptotic growth exponent. A disproof would identify parameters for which a positive exponent gap persists along arbitrarily large host sizes."
+        },
+        "zh": {
+          "statement": "对任意整数 $t,r\\ge 2$ 和任意实数 $\\varepsilon>0$，是否都存在整数 $N=N(t,r,\\varepsilon)$，使得每个整数 $n\\ge N$ 都满足下式？\n\n$$\\operatorname{ex}_t(n,K_t(r)) \\ge n^{\\,t-r^{1-t}-\\varepsilon}.$$",
+          "title": "完全平衡多部超图的图兰指数（Erdős 第 1158 题）",
+          "value": "若命题成立，已知上界的指数就是极值数的渐近增长指数。若命题被否证，则存在一组参数和无穷多个顶点数，使极值数低于将目标指数减去固定正量后所得的幂次下界。"
+        }
+      }
+    }
+  }
 }
